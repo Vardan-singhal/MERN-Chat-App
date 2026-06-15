@@ -42,7 +42,7 @@ const Login = () => {
       });
       setLoading(false);
     }
-  }
+  };
   return (
     <Box
       w="100%"
